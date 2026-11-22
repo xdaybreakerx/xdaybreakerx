@@ -3,7 +3,7 @@
 ### <p align="center">Software & Platform Engineer based in Naarm (Melbourne)</p>
 
 #### About me:
-- Currently completing a Grad. Dip. IT (Software Engineering) @ QUT.
+- Currently completing a Masters of IT (AI) @ QUT.
 - Background includes 8+ years at Apple in technical analysis, root-cause diagnostics, and process automation. 
 - Interests: Astronomy and astrophysics data, cloud observability, open-source software, homelabbing, and ~~good~~ great coffee.
 
@@ -14,7 +14,8 @@
 - Databases: PostgreSQL, MongoDB, Redis, Firebase
 
 #### Education
-- Graduate Diploma in IT (Software Development) - QUT (Expected 2026)
+- Graduate Diploma of IT (Software Development) - QUT (Expected 2026)
+- Masters of IT (AI) (Expected 2028)
 - Diploma of IT - AIT/Coder Academy (2024)
 
 #### Say Hi
