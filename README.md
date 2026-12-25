@@ -22,6 +22,3 @@
 - [portfolio](https://xandersalathe.com/)
 - [email](mailto:hello@xandersalathe.com)
 - [LinkedIn](https://linkedin.com/in/xander-salathe)
-
-<!-- easter egg 
-![loading...](dino.gif) -->
